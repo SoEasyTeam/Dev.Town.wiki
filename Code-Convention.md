@@ -1,10 +1,10 @@
-# 들여쓰기
+# 1. 들여쓰기
 
 HTML / CSS / JS 모두 들여쓰기는 4**칸(프리티어)**입니다.
 
-# HTML
+# 2. HTML
 
-## 클래스명
+## 2-1. 클래스명
 
 ```jsx
 [기능-용도] 
@@ -18,9 +18,9 @@ sns 리스트 > .list-sns
 - [[W3C validator](https://validator.w3.org/)](https://validator.w3.org/)를 통과할 수 있도록 웹 표준에 맞게 작성
 - 시맨틱 태그 사용 및 접근성을 고려하도록 노력하기
 
-# CSS
+# 3. CSS
 
-## CSS 속성 순서
+## 3-1. CSS 속성 순서
 
 ```jsx
 1. display
@@ -42,7 +42,7 @@ sns 리스트 > .list-sns
 11. 기타
 ```
 
-## 따옴표
+## 3-2. 따옴표
 
 - **작은 따옴표** 사용
 
@@ -64,14 +64,14 @@ sns 리스트 > .list-sns
 @charset "UTF-8"
 ```
 
-# JS
+# 4. JS
 
 - ES6+ 문법 사용
 - var 금지
 - 세미콜론 필수
 - **작은 따옴표** 사용
 
-## 변수명
+## 4-1. 변수명
 
 - 일반적인 변수, 함수: **camelCase**
 
@@ -103,7 +103,7 @@ class MyClass {
 }
 ```
 
-# React
+# 5. React
 
 - **styled-components 사용**
     
@@ -164,7 +164,7 @@ export const MainPageLayout = styled.div`
 `;
 ```
 
-### **Styled Components : Naming Convention**
+## 5-1. **Styled Components : Naming Convention**
 
 **1)** 최상위 부모
 
@@ -224,7 +224,7 @@ export const MainPageLayout = styled.div`
     ![https://user-images.githubusercontent.com/33610315/133806476-1e36da26-a158-4645-b2dc-b365e95074bf.png](https://user-images.githubusercontent.com/33610315/133806476-1e36da26-a158-4645-b2dc-b365e95074bf.png)
     
 
-# 파일명
+# 6. 파일명
 
 - HTML: **kebab-case**
 - CSS: **kebab-case**
@@ -233,7 +233,7 @@ export const MainPageLayout = styled.div`
     - component: **PascalCase**
     - style: **camelCase**
 
-# 커밋
+# 7. 커밋
 
 <aside>
 💡 커밋은 논리적으로 구분이 되고, 일관성이 유지되는 단위로 최대한 작게 쪼개서 되어야합니다.
