@@ -1,6 +1,6 @@
 <h1>참쉽조잉</h1>
     <details>
-      <summary>🎨회의록</summary>
+      <summary>🎨 회의록</summary>
       <ul>
         <li>
           <a
@@ -17,7 +17,7 @@
       </ul>
     </details>
     <details>
-      <summary>📌규칙</summary>
+      <summary>📌 규칙</summary>
       <ul>
         <li>
           <a href="https://github.com/SoEasyTeam/Dev.Town/wiki/Code-Convention"
