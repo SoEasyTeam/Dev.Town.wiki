@@ -4,6 +4,12 @@
       <ul>
         <li>
           <a
+            href="https://github.com/SoEasyTeam/Dev.Town/wiki/22-06-29-%ED%9A%8C%EC%9D%98%EB%A1%9D"
+            >22-06-29</a
+          >
+        </li>
+        <li>
+          <a
             href="https://github.com/SoEasyTeam/Dev.Town/wiki/22-06-28-%ED%9A%8C%EC%9D%98%EB%A1%9D"
             >22-06-28</a
           >
