@@ -4,7 +4,7 @@
       <ul>
         <li>
           <a
-            href="https://github.com/SoEasyTeam/Dev.Town/wiki/22-06-30-%ED%9A%8C%EC%9D%98%EB%A1%9D"
+            href="https://github.com/SoEasyTeam/Dev.Town/wiki/22-06-30"
             >22-06-30</a
           >        
         </li>
