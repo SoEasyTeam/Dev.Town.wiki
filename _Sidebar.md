@@ -26,6 +26,12 @@
             >22-06-26</a
           >
         </li>
+        <li>
+          <a
+            href="https://github.com/SoEasyTeam/Dev.Town/wiki/22-07-04-%ED%9A%8C%EC%9D%98%EB%A1%9D"
+            >22-07-04</a
+          >
+        </li>
       </ul>
     </details>
     <details>
