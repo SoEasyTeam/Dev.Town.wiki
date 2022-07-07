@@ -38,7 +38,6 @@
             >22-06-26</a
           >
         </li>
-
       </ul>
     </details>
     <details>
